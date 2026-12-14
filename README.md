@@ -1,16 +1,77 @@
-# React + Vite
+# ResuCraft – Interactive Resume Builder
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+ResuCraft is a responsive, frontend-based resume builder that allows users to create, customize and export professional resumes through a simple and intuitive interface.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[Visit ResuCraft] (https://resucraft-five.vercel.app/)
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Real-time resume preview
+- Dynamic personal details, education, experience and project forms
+- Add and remove technical skills
+- Three customizable templates: Classic, Modern and Editorial
+- Automatic data persistence using LocalStorage
+- A4 PDF export
+- Responsive user interface
+- No registration required
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- LocalStorage
+- Vite
+- Git and GitHub
+- Vercel
+
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/izhaanarafat21-web/ResuCraft.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd ResuCraft
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## Key Concepts Implemented
+
+- React components and props
+- State management using useState
+- Side effects using useEffect
+- Controlled form inputs
+- Conditional rendering
+- Array manipulation using map, filter and some
+- Browser-based data persistence
+- CSS media queries and print styling
+
+## Architecture
+
+ResuCraft is a client-side application. Resume information is managed through React state and stored in the browser using LocalStorage. No backend or external database is required.
+
+## Future Improvements
+
+- Drag-and-drop section reordering
+- Additional resume templates
+- Custom font and color selection
+- Cloud-based resume storage
