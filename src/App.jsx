@@ -56,7 +56,7 @@ function App() {
           {/* Left Side */}
           <div className="hero-content">
             <p className="eyebrow">
-              THE RESUME STUDIO / 01
+              Free Online Resume Builder
             </p>
 
             <h1>
@@ -96,18 +96,18 @@ function App() {
           <div className="hero-preview">
 
             <div className="preview-label">
-              THE CLASSIC EDITION — 01
+              Classic Resume Template
             </div>
 
             <article className="resume-paper">
-              <h2>Alex Morgan</h2>
+              <h2>Your Name</h2>
 
               <p className="resume-role">
                 Frontend Developer
               </p>
 
               <p className="resume-contact">
-                alex@example.com · India · Portfolio
+                yourname@example.com · India · Portfolio
               </p>
 
               <hr />
@@ -123,11 +123,9 @@ function App() {
 
               <section className="resume-section">
                 <h3>Projects</h3>
-                <h4>Interactive Resume Builder</h4>
+                <h4>Expense Tracker</h4>
                 <p>
-                  Developed a responsive web application
-                  with live editing and customizable
-                  resume templates.
+                  Built a web application to manage daily expenses and track spending.
                 </p>
               </section>
 
